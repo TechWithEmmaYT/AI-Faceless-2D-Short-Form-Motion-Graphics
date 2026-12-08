@@ -7,7 +7,7 @@
 ## 💛 Sponsored by Fish Audio
 
 Every voiceover in this project is generated with **Fish Audio** through its MCP server, right inside Claude Code.
-👉 [Try Fish Audio](https://fish.audio)
+👉 [Try Fish Audio](https://fish.audio/?fpr=i4bfsz)
 
 
 ## ❤️ Support the Channel
